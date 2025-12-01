@@ -29,7 +29,7 @@ static EventGroupHandle_t s_wifi_event_group;
 #define WIFI_CONNECTED_BIT BIT0
 esp_mqtt_client_handle_t client = NULL;
 
-// --- CÓDIGO DO DHT11 (O MESMO DE ANTES) ---
+// --- CÓDIGO DO DHT11 ---
 typedef struct {
     int temperature;
     int humidity;
