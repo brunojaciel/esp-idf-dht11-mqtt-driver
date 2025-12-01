@@ -14,13 +14,13 @@
 
 // --- CONFIGURAÇÕES ---
 #define DHT_PIN GPIO_NUM_2
-#define WIFI_SSID      "BRUNO _JACIEL_2.4"      // <--- ALTERE AQUI
-#define WIFI_PASS      "Zeus5547"     // <--- ALTERE AQUI
-#define MQTT_BROKER_URI "mqtt://broker.hivemq.com" // <--- SEU BROKER AQUI
+#define WIFI_SSID      "YOUR_WIFI_SSID"
+#define WIFI_PASS      "YOUR_WIFI_PASSWORD"
+#define MQTT_BROKER_URI "mqtt://broker.hivemq.com" // Example
 
 // Tópicos
-#define TOPIC_TEMP "mestrado/iot/aluno/mello/temperatura"
-#define TOPIC_HUMI "mestrado/iot/aluno/mello/umidade"
+#define TOPIC_TEMP "mestrado/iot/aluno/mello/temperatura" // Example
+#define TOPIC_HUMI "mestrado/iot/aluno/mello/umidade" // Example
 
 static const char *TAG = "MQTT_DHT";
 
